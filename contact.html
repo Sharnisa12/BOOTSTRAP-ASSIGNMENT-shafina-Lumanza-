@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Muslim Association of Malawi</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    
+    <style>
+        /* Theme Colors */
+        :root { --green: #198754; --dark-green: #245B45; --gold: #E1A642; }
+        body { background-color: #F7F6F0; }
+
+        /* Header & Navbar */
+        .topbar { background-color: var(--dark-green); padding: 10px 0; }
+        .topbar .nav-link { color: white; padding: 5px 15px; font-weight: 500; }
+        .topbar .nav-link:hover, .topbar .nav-link.active { color: var(--gold); }
+        .social a { color: white; margin-left: 15px; font-size: 1.2rem; }
+        .mainbar { padding: 15px 0; border-bottom: 3px solid var(--gold); }
+        .brand { font-weight: bold; color: var(--dark-green); text-decoration: none; font-size: 1.2rem; line-height: 1.1; }
+        .btn-donate-nav { background-color: var(--gold); color: #000; font-weight: bold; border-radius: 0; }
+
+        /* Page Title */
+        .page-title { color: var(--dark-green); font-weight: bold; text-align: center; margin: 40px 0; }
+
+        /* Contact Info Cards */
+        .info-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            height: 100%;
+            border-top: 4px solid var(--gold);
+        }
+        .info-card i { font-size: 2.5rem; color: var(--dark-green); margin-bottom: 15px; }
+        .info-card h5 { font-weight: bold; color: var(--dark-green); }
+        .info-card p { color: #555; margin-bottom: 0; }
+
+
+        .contact-form-box {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            margin-bottom: 50px;
+        }
+        .form-control {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+        .form-control:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 0.2rem rgba(225, 166, 66, 0.25);
+        }
+        .btn-submit {
+            background-color: var(--dark-green);
+            color: white;
+            font-weight: bold;
+            padding: 12px;
+            width: 100%;
+            border: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn-submit:hover {
+            background-color: var(--green);
+            color: white;
+        }
+
+
+        .site-footer { background-color: var(--dark-green); color: white; padding: 40px 0 20px; margin-top: 50px; text-align: center; }
+        .site-footer p { margin-bottom: 10px; }
+        .social-links a { color: white; font-size: 1.5rem; margin: 0 10px; transition: 0.3s; }
+        .social-links a:hover { color: var(--gold); }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="site-header">
+        <div class="topbar">
+            <div class="container d-flex justify-content-between align-items-center">
+                <ul class="nav">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="news.html">News</a></li>
+                    <li><a class="nav-link" href="events.html">Events</a></li>
+                    <li><a class="nav-link" href="media.html">Media</a></li>
+                    <li><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="social d-none d-md-block">
+                    <a href="https://www.facebook.com/mam.org.mw"><i class="bi bi-facebook"></i></a>
+                    <a href="https://twitter.com/mam_org_mw"><i class="bi bi-twitter-x"></i></a>
+                    <a href="https://www.instagram.com/mam_org_mw"><i class="bi bi-instagram"></i></a>
+                    <a href="https://wa.me/2651234567"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="mainbar navbar navbar-expand-lg bg-white">
+            <div class="container">
+                <a class="brand" href="index.html">Muslim Association<br>of Malawi</a>
+                <a href="donate.html" class="btn btn-donate-nav px-4 py-2 ms-auto">Donate</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <h1 class="page-title">Get in Touch</h1>
+
+        <!-- Contact Information Cards -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="info-card">
+                    <i class="bi bi-geo-alt"></i>
+                    <h5>Our Location</h5>
+                    <p>Blantyre Main Office<br>Malawi</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="info-card">
+                    <i class="bi bi-telephone"></i>
+                    <h5>Phone Number</h5>
+                    <p>+265 1 234 567<br>Mon-Fri, 8am - 5pm</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="info-card">
+                    <i class="bi bi-envelope"></i>
+                    <h5>Email Address</h5>
+                    <p>info@mam.org.mw<br>support@mam.org.mw</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="contact-form-box">
+                    <h3 class="text-center fw-bold mb-4" style="color: var(--dark-green);">Send us a Message</h3>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Your Name</label>
+                                <input type="text" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Your Email</label>
+                                <input type="email" class="form-control" placeholder="john@example.com" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Subject</label>
+                                <input type="text" class="form-control" placeholder="How can we help you?" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Message</label>
+                                <textarea class="form-control" rows="5" placeholder="Write your message here..." required></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn-submit"><i class="bi bi-send me-2"></i> Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <h4 style="color: var(--gold); font-weight: bold; margin-bottom: 15px;">Muslim Association of Malawi</h4>
+            <p>Blantyre, Malawi | info@mam.org.mw | +265 1 234 567</p>
+            <div class="social-links my-3">
+                <a href="https://www.facebook.com/mam.org.mw"><i class="bi bi-facebook"></i></a>
+                <a href="https://twitter.com/mam_org_mw"><i class="bi bi-twitter-x"></i></a>
+                <a href="https://www.instagram.com/mam_org_mw"><i class="bi bi-instagram"></i></a>
+                <a href="https://wa.me/2651234567"><i class="bi bi-whatsapp"></i></a>
+            </div>
+            <p class="small text-muted">&copy; 2026 Muslim Association of Malawi. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

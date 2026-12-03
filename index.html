@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muslim Association of Malawi</title>
+    <link href="css - Copy/css/bootstrap-grid.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css - Copy/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        @media (min-width: 992px) {
+            .dropdown:hover>.dropdown-menu {
+                display: block;
+            }
+        }
+
+
+        #carouselExampleCaptions .carousel-item img {
+            height: 550px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        #carouselExampleCaptions .carousel-indicators [data-bs-target] {
+            width: 40px;
+            height: 5px;
+            border-radius: 0;
+            background-color: #fff;
+            opacity: 0.5;
+            border: none;
+            margin: 0 5px;
+            transition: opacity 0.3s ease;
+        }
+
+        /* 3. Make the active line visible */
+        #carouselExampleCaptions .carousel-indicators .active {
+            opacity: 1;
+            background-color: #ffc107;
+        }
+
+
+        #carouselExampleCaptions .carousel-item::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 60%);
+            z-index: 1;
+        }
+
+        #carouselExampleCaptions .carousel-caption {
+            z-index: 2;
+            
+            bottom: 3rem;
+        
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="sticky-top">
+
+        <!--top bar -->
+        <nav class="bg-success" aria-label="Site sections">
+            <div class="container d-flex justify-content-between align-items-center">
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link bg-white text-success fw-bold px-4 py-3" href="index.html"
+                            aria-current="page">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white px-4 py-3" href="news.html">News</a></li>
+                    <li class="nav-item"><a class="nav-link text-white px-4 py-3" href="events.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link text-white px-4 py-3" href="media.html">Media</a></li>
+                    <li class="nav-item d-none d-md-block"><a class="nav-link text-white px-4 py-3" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <div class="d-none d-sm-flex gap-3 fs-5">
+                    <a class="text-white" href="https://www.facebook.com" aria-label="Facebook"><i
+                            class="bi bi-facebook"></i></a>
+                    <a class="text-white" href="https://twitter.com" aria-label="X (Twitter)"><i
+                            class="bi bi-twitter-x"></i></a>
+                    <a class="text-white" href="https://www.instagram.com" aria-label="Instagram"><i
+                            class="bi bi-instagram"></i></a>
+                    <a class="text-white" href="https://wa.me/1234567890" aria-label="WhatsApp"><i
+                            class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+        </nav>
+
+        <!--main bar -->
+        <nav class="navbar navbar-expand-lg bg-white border-bottom border-warning border-3 py-0"
+            aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2 text-success fw-bold" href="#">
+                    <!-- Replace with your logo file -->
+                    <img src="images/Screenshot (1267).png" alt="" width="52" onerror="this.style.display='none'">
+                    <span class="lh-sm">Muslim Association<br>of Malawi</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav me-auto ms-lg-4">
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle py-3" href="about.html" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">About Us</a>
+                            <ul class="dropdown-menu border-0 shadow rounded-0 rounded-bottom mt-0">
+                                <li><a class="dropdown-item" href="history.html">Our History</a></li>
+                                <li><a class="dropdown-item" href="offices.html">Regional Offices</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle py-3" href="programs.html" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Programs</a>
+                            <ul class="dropdown-menu border-0 shadow rounded-0 rounded-bottom mt-0">
+                                <li><a class="dropdown-item" href="education.html">Education</a></li>
+                                <li><a class="dropdown-item" href="health.html">Health</a></li>
+                                <li><a class="dropdown-item" href="youth-women.html">Youth and Women</a></li>
+                                <li><a class="dropdown-item" href="community-development.html">Community Development</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle py-3" href="resources.html" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Resources</a>
+                            <ul class="dropdown-menu border-0 shadow rounded-0 rounded-bottom mt-0">
+                                <li><a class="dropdown-item" href="prayer-times.html">Prayer Times</a></li>
+                                <li><a class="dropdown-item" href="publications.html">Publications</a></li>
+                                <li><a class="dropdown-item" href="downloads.html">Downloads</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle py-3" href="get-involved.html" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">Get Involved</a>
+                            <ul class="dropdown-menu border-0 shadow rounded-0 rounded-bottom mt-0">
+                                <li><a class="dropdown-item" href="membership.html">Membership</a></li>
+                                <li><a class="dropdown-item" href="volunteer.html">Volunteer</a></li>
+                                <li><a class="dropdown-item" href="partner-with-us.html">Partner With Us</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+
+                    <a href="#" class="btn btn-warning fw-bold my-2 my-lg-0">Donate</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="container mt-5 mb-3 text-center">
+            <h1 class="display-5 fw-bold text-success">Welcome to the Muslim Association of Malawi</h1>
+        </div>
+
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- The Line Bar Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div id="cardCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-wrap="true"></div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/Zakat Organisations South Africa.jpg" class="d-block w-100"
+                        alt="Zakat Organisations South Africa">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Empowering Communities Across Malawi.</h5>
+                        <p>Since our establishment in 1957, we have been supporting and uplifting Muslim communities
+                            throughout the country.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/Mauritanian Madrassas _ Scott Nelson.jpg" class="d-block w-100" alt="Madraasah">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Secular Values in Islamic Education.</h5>
+                        <p>We believe in promoting secular values alongside Islamic principles to provide a well-rounded
+                            education for our students.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/OIC Islamic Bank Funds 100K Surgeries in Africa ____.jpg" class="d-block w-100"
+                        alt="Community Outreach">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Community Outreach Programs.</h5>
+                        <p>We are committed to serving our communities through various outreach initiatives and social
+                            services.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <div class="bg-success" style="height: 10px; width: 100%;">
+        </div>
+        <section class="py-5 bg-light">
+            <div class="container">
+
+                <!-- Header and Controls -->
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="fw-bold text-success mb-0">Recent Updates</h2>
+                    <!-- Top navigation buttons -->
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-outline-success btn-sm" type="button" data-bs-target="#cardCarousel"
+                            data-bs-slide="prev">
+                            <i class="bi bi-chevron-left"></i> Prev
+                        </button>
+                        <button class="btn btn-outline-success btn-sm" type="button" data-bs-target="#cardCarousel"
+                            data-bs-slide="next">
+                            Next <i class="bi bi-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                
+                <div id="cardCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-wrap="true">
+                    <div class="carousel-inner">
+
+                        <!-- SLIDE 1 -->
+                        <div class="carousel-item active">
+                            <div class="row g-3">
+
+                                <!-- Card 1 -->
+                                <div class="col-12 col-md-6 col-lg-3">
+                                    <div class="card h-100 border-0 shadow-sm">
+                                        <img src="images/Zakat Organisations South Africa.jpg"
+                                            class="card-img-top object-fit-cover" style="height: 200px;" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title fw-bold text-success">Zakat Distribution</h5>
+                                            <p class="card-text text-muted small">Learn more about our recent Zakat
+                                                distribution.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 2 -->
+                                <div class="col-12 col-md-6 col-lg-3">
+                                    <div class="card h-100 border-0 shadow-sm">
+                                        <img src="images/Mauritanian Madrassas _ Scott Nelson.jpg"
+                                            class="card-img-top object-fit-cover" style="height: 200px;" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title fw-bold text-success">Islamic Education</h5>
+                                            <p class="card-text text-muted small">Updates on our Madrassas and secular
+                                                values.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 3 -->
+                                <div class="col-12 col-md-6 col-lg-3">
+                                    <div class="card h-100 border-0 shadow-sm">
+                                        <img src="images/OIC Islamic Bank Funds 100K Surgeries in Africa ____.jpg"
+                                            class="card-img-top object-fit-cover" style="height: 200px;" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title fw-bold text-success">Health Initiatives</h5>
+                                            <p class="card-text text-muted small">Read about the new funding for
+                                                surgeries.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 4 -->
+                                <div class="col-12 col-md-6 col-lg-3">
+                                    <div class="card h-100 border-0 shadow-sm">
+                                        <img src="images/A Beautiful Day of Learning at Mogadishu Primary___.jpg"
+                                            class="card-img-top object-fit-cover" style="height: 200px;" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title fw-bold text-success">Educational Program</h5>
+                                            <p class="card-text text-muted small">We are excited to announce our new
+                                                educational program.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+
+            </div>
+        </section>
+        <section class="py-5 bg-light">
+            <div class="container">
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+                        <div class="position-relative overflow-hidden rounded shadow-sm">
+
+                            <img src="images/Screenshot (1264).png" class="img-fluid w-100 object-fit-cover"
+                                style="height: 400px;" alt="MAM Community Outreach">
+
+                            <!-- The dark gradient -->
+                            <div class="position-absolute bottom-0 start-0 w-100 p-4"
+                                style="background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);">
+                                <h2 class="text-white fw-bold mb-1">Our Latest News</h2>
+                                <p class="text-white mb-0 fs-5">MAM Distributes Food Packages to Vulnerable Families
+                                    Across Malawi</p>
+                                <a href="#" class="text-warning text-decoration-none fw-bold mt-2 d-inline-block">Read
+                                    More &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-6">
+                        <div class="position-relative overflow-hidden rounded shadow-sm bg-secondary">
+                            <img src="images/319755642278044616.jpg" class="img-fluid w-100 object-fit-cover"
+                                style="height: 400px;" alt="MAM Education Program">
+
+                            <div class="position-absolute bottom-0 start-0 w-100 p-4"
+                                style="background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);">
+                                <h2 class="text-white fw-bold mb-1">Community Initiative</h2>
+                                <p class="text-white mb-0 fs-5">MAM Supports Islamic Education with New Facilities in
+                                    Regional Madrassas</p>
+                                <a href="#" class="text-warning text-decoration-none fw-bold mt-2 d-inline-block">Read
+                                    More &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand d-flex align-items-center gap-3 mb-3">
+                        <img src="images/Screenshot (1267).png" alt="MAM Logo" class="footer-logo"
+                            onerror="this.style.display='none'">
+                        <h4 class="mb-0">Muslim Association<br>of Malawi</h4>
+                    </div>
+                    <p>The Muslim Association of Malawi is dedicated to serving our communities and spreading Islamic
+                        values across the country.</p>
+                    <p class="footer-tagline">Faith, Unity, and Service.</p>
+
+                    <!-- Social Media Icons -->
+                    <div class="footer-social-links">
+                        <a href="https://www.facebook.com/MAMMalawi" target="_blank" rel="noopener noreferrer"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="https://twitter.com/MAMMalawi" target="_blank" rel="noopener noreferrer"><i
+                                class="bi bi-twitter-x"></i></a>
+                        <a href="https://www.instagram.com/MAMMalawi" target="_blank" rel="noopener noreferrer"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="https://wa.me/2651234567" target="_blank" rel="noopener noreferrer"><i
+                                class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Our Programs</a></li>
+                        <li><a href="news.html">News & Events</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mt-4 mt-lg-0">
+                    <h5 class="footer-heading">Today's Prayer Times</h5>
+                    <ul class="footer-links prayer-times-list p-0">
+                        <li><span>Fajr</span> <span>4:30 AM</span></li>
+                        <li><span>Dhuhr</span> <span>11:45 AM</span></li>
+                        <li><span>Asr</span> <span>3:15 PM</span></li>
+                        <li><span>Maghrib</span> <span>5:45 PM</span></li>
+                        <li><span>Isha</span> <span>7:15 PM</span></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact Info -->
+                <div class="col-lg-3 col-md-6 mt-4 mt-lg-0">
+                    <h5 class="footer-heading">Contact Us</h5>
+                    <ul class="footer-contact p-0">
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Blantyre, Malawi</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            <a href="tel:+2651234567" class="tel" style="color: inherit;">+265 1 234 567</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            <a href="mailto:info@mam.org.mw" style="color: inherit;">info@mam.org.mw</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p class="mb-0 text-white">&copy; 2026 Muslim Association of Malawi. All Rights Reserved.</p>
+                <p class="mb-0 text-white">Designed with <i class="bi bi-heart-fill text-warning"></i> for the Ummah</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

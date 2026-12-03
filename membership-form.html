@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Membership Form | MAM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        :root { --green: #198754; --dark-green: #245B45; --gold: #E1A642; }
+        body { background-color: #F7F6F0; }
+        
+        .doc-header { background-color: var(--dark-green); color: white; padding: 30px 0; text-align: center; }
+        .doc-header h1 { font-weight: bold; color: var(--gold); }
+        
+        .document-container {
+            background: white;
+            padding: 40px;
+            margin-top: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .document-container h2 { color: var(--dark-green); font-weight: bold; border-bottom: 2px solid var(--gold); padding-bottom: 10px; margin-bottom: 20px; }
+        
+        .form-label { font-weight: bold; color: var(--dark-green); }
+        
+        .btn-submit {
+            background-color: var(--dark-green);
+            color: white;
+            font-weight: bold;
+            width: 100%;
+            padding: 12px;
+            border: none;
+        }
+        .btn-submit:hover { background-color: var(--green); }
+    </style>
+</head>
+<body>
+
+    <!-- Simple Header -->
+    <div class="doc-header">
+        <h1>Muslim Association of Malawi</h1>
+        <p class="mb-0">Membership Registration Form</p>
+    </div>
+
+    <!-- Form Content -->
+    <div class="container mb-5">
+        <div class="document-container">
+            
+            <h2>Become a Member</h2>
+            <p class="text-muted mb-4">Join us in serving the community and spreading the values of Islam. Please fill out the form below completely.</p>
+            
+            <form>
+                <div class="row g-3">
+                    <!-- Personal Info -->
+                    <div class="col-md-6">
+                        <label class="form-label">First Name</label>
+                        <input type="text" class="form-control" placeholder="Enter first name" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Last Name</label>
+                        <input type="text" class="form-control" placeholder="Enter last name" required>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <label class="form-label">Date of Birth</label>
+                        <input type="date" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Gender</label>
+                        <select class="form-select" required>
+                            <option value="">Select...</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="col-md-6">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" class="form-control" placeholder="+265 000 000 000" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-control" placeholder="email@example.com" required>
+                    </div>
+
+                    <!-- Location -->
+                    <div class="col-md-6">
+                        <label class="form-label">District / Region</label>
+                        <input type="text" class="form-control" placeholder="e.g., Blantyre" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Occupation</label>
+                        <input type="text" class="form-control" placeholder="Your job/studies">
+                    </div>
+
+                    <!-- Membership Type -->
+                    <div class="col-12 mt-4">
+                        <label class="form-label">Membership Type</label>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="memberType" id="regular" checked>
+                            <label class="form-check-label" for="regular">Regular Member</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="memberType" id="student">
+                            <label class="form-check-label" for="student">Student Member</label>
+                        </div>
+                    </div>
+
+                    <!-- Submit -->
+                    <div class="col-12 mt-5">
+                        <button type="submit" class="btn btn-submit"><i class="bi bi-person-plus-fill me-2"></i> Submit Application</button>
+                    </div>
+                </div>
+            </form>
+
+            <div class="mt-4 text-center">
+                <a href="media.html" class="text-decoration-none text-muted"><i class="bi bi-arrow-left"></i> Back to Media</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
